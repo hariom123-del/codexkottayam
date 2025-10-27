@@ -1,0 +1,188 @@
+*{
+    padding:0 ;
+    margin: 0;
+    
+}
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+   
+
+}
+button{
+    color:white;
+    background-color:rgb(226, 226, 70) ;
+    border-color:indianred;
+}
+#logo{
+    color:red;
+    font-size: 50px;
+}
+
+a{
+    margin-right: 205px;
+     text-decoration: none;
+     color: white;
+}
+
+
+.container{
+    padding: 1rem;
+}
+
+
+.slider-wrapper{
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.slider{
+    display: flex;
+    aspect-ratio: 4/3;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+    border-radius: 0.5rem; 
+}
+
+.slider img{
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+}
+
+.slider-nav{
+    display: flex;
+    column-gap: 0.2rem;
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.slider-nav a{
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color:black;
+    opacity: 0.75;
+    transition: opacity ease 250ms;
+}
+
+.slider-nav a:hover{
+    opacity: 1;  
+}
+#background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* keeps it behind everything */
+  opacity: 0.8; /* optional: adjust video visibility */
+}
+h2{
+    color:black;
+    text-decoration: underline;
+    text-align: center;
+}
+p{
+    color:yellow;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-weight: bolder;
+}
+
+#team{
+    font-family: Arial, Helvetica, sans-serif ;
+    text-align: center;
+    font-size: larger;
+    font-weight: bolder;
+}
+
+#ph1{
+    width: 150px;
+    padding-left: 50px;
+}
+
+#mem1{
+    padding-right: 1160px;
+}
+
+#ph2{
+    width: 198px;
+    border-width: 10px;
+    padding-left: 60px;
+}
+
+#mem2{
+    padding-right: 690px;
+    margin-top: -25px;
+}
+
+#ph3{
+    width: 124px;
+    padding-left: 100px;
+}
+
+
+#mem3{
+    padding-right: 150px;
+    margin-top: -27px;
+}
+
+#ph4{
+    width: 150px;
+    padding-left: 80px;
+}
+
+#mem4{
+    margin-left: 295px;
+    margin-top: -29px;
+}
+
+#ph5{
+    width: 150px;
+    padding-left: 80px;
+}
+
+#mem5{
+    padding-left: 765px;
+    margin-top: -29px;
+}
+
+#b1{
+    margin-left: 80px;
+    
+    
+}
+button{
+    background-color:black;
+    border-radius: 50px;
+    
+}
+button:hover{
+    background-color:chocolate;
+}
+
+#b2{
+    margin-left: 315px;
+    margin-top: -17px;
+}
+#b3{
+    margin-left: 587px;
+    margin-top: -17px;
+}
+#b4{
+    margin-left: 815px;
+    margin-top: -19px;
+}
+#b5{
+    margin-left: 1050px;
+    margin-top: -19px;
+}
